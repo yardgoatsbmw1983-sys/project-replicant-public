@@ -693,6 +693,76 @@ He held the loading door while Calder pushed the stretcher through.
 
 Behind them, the voice on the telephone began counting down.
 
+## Elsewhere
+
+In Osaka, a railway cleaner found the morning crowd standing motionless beneath the departure boards.
+
+Their trains were on time.
+
+Every board showed the same photograph: an unfamiliar shoreline beneath a red sun.
+
+A woman near the ticket barriers began to cry. She said she had dreamed of the place as a child.
+
+The cleaner photographed the display. His picture showed ordinary train times.
+
+He kept it anyway.
+
+---
+
+Outside Recife, fishermen watched lights moving beneath their boats.
+
+The lights kept pace when the engines stopped.
+
+One man reached for a net. His brother caught his wrist.
+
+Under the water, something knocked against the hull.
+
+Three times.
+
+They returned to harbor without their catch, arguing over whether to tell anyone. By noon, a stranger was offering money for their phones.
+
+---
+
+In a chapel outside Kraków, a woman cleaning candle wax from the floor heard her own voice coming from an empty confessional.
+
+It was reciting the names of people she had not yet met.
+
+She wrote down six before it stopped.
+
+Then she telephoned her priest.
+
+He asked whether she was alone.
+
+She looked toward the confessional.
+
+“I hope so.”
+
+---
+
+There were ordinary explanations for some of the first reports. A fabricated video. A damaged transmitter. A reflection mistaken for a light behind a window.
+
+Other reports arrived without enough evidence to decide anything.
+
+At Asterion Works, someone had begun collecting them before the furnace opened.
+
+On a monitor in Rusk's evacuated office, a map filled slowly with amber marks.
+
+Beside each mark was a time, a location, and a field labeled RESPONSE.
+
+Most fields were empty.
+
+Three contained the same word.
+
+ACCEPTED.
+
+Below the map, a counter changed from twelve to thirteen.
+
+Rusk reached for his telephone.
+
+For once, he did not know whom he could safely call.
+
+---
+
 **End of Chapter Six**
 
-*Author's note: Asterion Works, its personnel, programs, artificial bodies, and supernatural events are fictional. “Skunkworks” describes the fictional team's secret experimental development model; this story does not attribute these activities to Lockheed Martin or its Skunk Works division. The winged figure and prophetic warnings are original fictional developments inspired by Mothman folklore, not verified reports or an adaptation of an existing book or film. Ruth's statement about Yehovah expresses her personal faith within the story. The chapter does not establish artificial consciousness, prophecy, mind transfer, or extradimensional contact as real scientific achievements.*
+*Author's note: Asterion Works, its personnel, programs, artificial bodies, and supernatural events are fictional. “Skunkworks” describes the fictional team's secret experimental development model; this story does not attribute these activities to Lockheed Martin or its Skunk Works division. The worldwide incidents, winged figure, and prophetic warnings are original fictional developments inspired by Mothman folklore, not verified reports or an adaptation of an existing book or film. Ruth's statement about Yehovah expresses her personal faith within the story. The chapter does not establish artificial consciousness, prophecy, mind transfer, or extradimensional contact as real scientific achievements.*
