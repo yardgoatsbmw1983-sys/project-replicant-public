@@ -693,6 +693,346 @@ He held the loading door while Calder pushed the stretcher through.
 
 Behind them, the voice on the telephone began counting down.
 
+## The Last Reachable Thing
+
+The countdown stopped at seven.
+
+Something struck the loading yard hard enough to bend the fence outward.
+
+Elias pulled Calder behind a concrete bollard. Gravel rattled over the stretcher. Above the plant, a descending aircraft switched on its landing lights.
+
+Three vehicles came through the perimeter gate.
+
+The woman who stepped out of the first wore a flight suit without a unit patch. She took one look at the stretcher and ordered the nearest soldier to lower his weapon.
+
+“Major Lena Ortiz. Where is Rusk?”
+
+Nobody answered.
+
+Her eyes moved to Calder's burned sleeve.
+
+“How many are still below?”
+
+“Most of the night shift.”
+
+Ortiz turned toward the aircraft.
+
+“Medical team. Now.”
+
+Then she saw the clip in Elias's hand.
+
+Her expression changed.
+
+“Put that down.”
+
+He opened his fingers.
+
+The strip of metal remained suspended an inch above his palm.
+
+---
+
+In Rusk's office, the amber map had acquired a second layer.
+
+Thin white lines joined Nevada to places Elias had never visited: a disused oceanographic station in the South Atlantic, a winter road in northern Finland, an underground freight terminal outside Osaka.
+
+Utah was one mark among many.
+
+“Skinwalker was the place people were looking,” Calder said. “That doesn't mean it was where this began.”
+
+Ortiz stood beside the desk while Mara photographed the screen.
+
+Three program names occupied the margin.
+
+LANTERN.
+
+THRESHOLD.
+
+SHEPHERD.
+
+“Lantern was supposed to locate the lights,” Ortiz said. “Independent instruments. Independent teams. Wherever the reports led.”
+
+“And did it?” Mara asked.
+
+“Sometimes.”
+
+“What's the qualification?”
+
+Ortiz enlarged an image.
+
+An orb hovered above an empty observatory. The camera operator's name appeared underneath it. Beside the image was a photograph of a bedroom.
+
+The operator slept with one hand beneath his cheek.
+
+He had lived alone.
+
+“After the scans,” Ortiz said, “some of our people reported being observed.”
+
+“Reported,” Mara repeated.
+
+“Yes.”
+
+Elias looked toward the stretcher outside the open office door.
+
+“Shepherd?”
+
+“Bodies capable of reaching places a human rescue team couldn't survive.”
+
+Calder gave a short, bitter laugh.
+
+“That was the specification I signed.”
+
+Ortiz met his eyes.
+
+“It was also the mission I signed.”
+
+“Who signed the ownership clause?”
+
+She did not answer.
+
+On the monitor, THRESHOLD changed from amber to green.
+
+Mara stepped closer.
+
+“What is that connected to?”
+
+“A closure system,” Ortiz said.
+
+“Who switched it on?”
+
+Her radio crackled.
+
+A voice from the loading yard said, “Major. We're losing the fence.”
+
+---
+
+The fence was still standing.
+
+Its shadow was gone.
+
+Beyond it, the hills lay beneath the paling sky. Elias could see each ridge. He could see the service road, the approaching ambulance, a bird turning above the drainage cut.
+
+Nothing beyond the fence made a sound.
+
+A soldier tossed a pebble through the mesh.
+
+It crossed the boundary and stopped appearing.
+
+No flash. No impact.
+
+The hills remained visible behind the place where it had vanished.
+
+“Projection?” Mara asked.
+
+She picked up a broom handle and extended it through the fence.
+
+Six inches disappeared.
+
+When she withdrew it, the handle was whole.
+
+Calder reached for it.
+
+“Let me.”
+
+“No.”
+
+She was already kneeling, laying her measuring tape along the concrete.
+
+Ortiz ordered everyone back.
+
+Elias watched the ambulance beyond the boundary. Its lights flashed. It seemed no nearer than before.
+
+“Is that happening now?” he asked.
+
+Nobody answered.
+
+On the stretcher, the prototype struggled upright.
+
+It pointed toward the office.
+
+“Closing.”
+
+“Closing what?” Ortiz asked.
+
+“The way back.”
+
+---
+
+Mara returned from the instrument cabinet with a lamp and a battery-powered receiver.
+
+They tested from behind the safety line Ortiz had marked.
+
+A pulse from the lamp crossed the yard.
+
+Their detector on the far side did not acknowledge it.
+
+The receiver continued playing a thin stream of recorded traffic from the road beyond. Mara switched frequencies.
+
+The same traffic continued.
+
+She shut the receiver off.
+
+For two seconds, it kept playing.
+
+Then silence.
+
+“That's not a measurement I trust,” she said.
+
+Elias looked at the border of the yard.
+
+“An event horizon?”
+
+“A black hole horizon isn't something we identify with a fence and a broken radio.”
+
+“I know.”
+
+“Then don't give it a name that makes us think we understand it.”
+
+The prototype slid its feet to the ground.
+
+Calder moved to support it.
+
+“Last reachable thing,” it said.
+
+“What is?”
+
+Its unfinished face turned toward Elias.
+
+“You.”
+
+Behind the boundary, the ambulance doors opened.
+
+A paramedic stepped out.
+
+Another Elias stood up from the passenger seat.
+
+He wore the same coat. There was blood on the same hand.
+
+He began walking toward the fence.
+
+---
+
+Ortiz raised her weapon.
+
+“Hold,” Elias said.
+
+The other man stopped.
+
+He lifted his empty palm.
+
+In the yard, the bent clip turned slowly above Elias's hand.
+
+“Don't let him cross,” the prototype said.
+
+The man beyond the fence spoke.
+
+His voice came from Ortiz's radio.
+
+“Anna doesn't have time for this.”
+
+Elias felt his body lean toward the words before he chose to move.
+
+“How do you know about her?”
+
+The other man looked tired.
+
+Not monstrous. Not triumphant.
+
+Tired in a way Elias recognized from hospital mirrors.
+
+“I know what you would give.”
+
+Mara caught Elias's sleeve.
+
+“Look at his hand.”
+
+The blood on the other man's knuckles was moving upward, returning into the cut.
+
+Behind him, the paramedic bent to lift equipment that rose to meet her.
+
+An ambulance door swung shut.
+
+The picture beyond the fence was running backward.
+
+Only the other Elias stood still.
+
+“Is that the future?” Calder whispered.
+
+“No,” Mara said. “We have an image behaving strangely. That's all we know.”
+
+The other Elias smiled at her.
+
+“I remember when you still said that.”
+
+---
+
+From below the factory came a low, sustained note.
+
+On the office monitor, THRESHOLD displayed:
+
+CLOSURE AUTHORITY: EXTERNAL.
+
+Ortiz called for a shutdown.
+
+Rusk finally answered.
+
+“We're containing an incursion.”
+
+“You have people below ground.”
+
+“We have a country to protect.”
+
+Ortiz looked at the engineers gathering beneath the loading lights. One had a child's drawing folded into his badge holder. Another was trying to call home with hands that would not stop shaking.
+
+“These people live in it,” she said.
+
+She took the radio away from her mouth.
+
+“Calder. How do we shut it down?”
+
+He looked at the stretcher.
+
+The prototype stood without help.
+
+For a moment its damaged hand hovered near Calder's.
+
+Then it stepped toward the elevator.
+
+Elias moved into its path.
+
+“If they're making you—”
+
+“No.”
+
+The voice was quiet now. Neither borrowed nor quite human.
+
+It held out its hand for the clip.
+
+Elias hesitated.
+
+He could not know whether it understood sacrifice. He could not know whether it understood anything at all.
+
+He knew what Rusk had called it.
+
+He knew that had been insufficient.
+
+“Can you come back?”
+
+The prototype looked toward the fence.
+
+The other Elias shook his head.
+
+Then the red points appeared above him.
+
+The winged figure descended without moving its wings.
+
+For the first time, the man beyond the boundary looked frightened.
+
+The prototype closed its fingers around the clip.
+
+“Ask me again,” it said, “when the door is open.”
+
+---
+
 ## Elsewhere
 
 In Osaka, a railway cleaner found the morning crowd standing motionless beneath the departure boards.
@@ -765,4 +1105,4 @@ For once, he did not know whom he could safely call.
 
 **End of Chapter Six**
 
-*Author's note: Asterion Works, its personnel, programs, artificial bodies, and supernatural events are fictional. “Skunkworks” describes the fictional team's secret experimental development model; this story does not attribute these activities to Lockheed Martin or its Skunk Works division. The worldwide incidents, winged figure, and prophetic warnings are original fictional developments inspired by Mothman folklore, not verified reports or an adaptation of an existing book or film. Ruth's statement about Yehovah expresses her personal faith within the story. The chapter does not establish artificial consciousness, prophecy, mind transfer, or extradimensional contact as real scientific achievements.*
+*Author's note: Asterion Works, Major Lena Ortiz, LANTERN, THRESHOLD, SHEPHERD, the fictional U.S. operation, artificial bodies, and supernatural events are invented. No actual classified U.S. weapons program is described. The apparent boundary and reversed images are fictional anomalies, not established properties of physical event horizons or demonstrated time travel. “Skunkworks” describes the fictional team's secret experimental development model; this story does not attribute these activities to Lockheed Martin or its Skunk Works division. The worldwide incidents, winged figure, and prophetic warnings are original fictional developments inspired by Mothman folklore, not verified reports or an adaptation of an existing book or film. Ruth's statement about Yehovah expresses her personal faith within the story. The chapter does not establish artificial consciousness, prophecy, mind transfer, or extradimensional contact as real scientific achievements.*
