@@ -1,4 +1,4 @@
-# Chapter Six — The Asterion Works
+# Chapter Six — The Wings Above Asterion
 
 ## Northern Nevada
 ## November 30, 2026
@@ -149,6 +149,212 @@ Calder drew a breath.
 
 ---
 
+Mara's headlights found a figure standing on the road.
+
+She braked.
+
+Elias struck the dashboard with both hands. The seat belt tightened across his chest.
+
+For a moment he thought someone had stepped out wearing a coat. Then the shoulders unfolded.
+
+The figure was taller than the roadside emergency marker. Its head seemed sunk into its chest, and two red points reflected the headlights from a height no human face should have occupied.
+
+Mara put the car into reverse.
+
+“Wait,” Elias said.
+
+The figure turned sideways.
+
+What he had taken for a coat extended across both lanes.
+
+Mara accelerated backward. Gravel rattled beneath the chassis.
+
+The headlights flickered.
+
+When they steadied, the road was empty.
+
+Neither spoke until she had stopped reversing.
+
+“An animal?” Elias asked.
+
+“Possibly.”
+
+“Did you see wings?”
+
+“Yes.”
+
+She checked the rearview mirror before turning the car around.
+
+Her phone rang through the speakers.
+
+UNKNOWN CALLER.
+
+She declined it.
+
+The speakers continued ringing.
+
+Elias pulled the phone from its cradle. Its screen showed no active call.
+
+A man's voice filled the car.
+
+“Service crossing. Four seventeen. Do not let the driver take the lower road.”
+
+Then the speakers went silent.
+
+Mara stopped beneath a maintenance lamp. Elias photographed the dashboard clock with his own phone. She wrote the words on the back of a receipt.
+
+“Before we forget what was actually said,” she told him.
+
+He looked at the time.
+
+Four eleven.
+
+“Who knows we're on this road?”
+
+“Calder.”
+
+“And whoever owns your car.”
+
+She looked at him.
+
+He wanted her to deny it.
+
+Instead she took a screwdriver from the glove compartment and pried the communications module out of its mounting.
+
+---
+
+At four sixteen they reached the service crossing.
+
+A white employee shuttle stood beyond the intersection. Its driver had opened his door to speak to a woman in a maintenance truck.
+
+A sign directed overnight staff toward the lower access road.
+
+Mara parked across its entrance.
+
+The shuttle driver leaned on his horn.
+
+Elias got out.
+
+“Give us a minute.”
+
+“I'm already late.”
+
+Through the windshield Elias could see six people in work clothes. One slept with his head against a folded coat. Another held a paper cup in both hands.
+
+He thought of how ridiculous he must look: a stranger blocking a road because a voice had come through speakers that might have been remotely controlled.
+
+“There's a possible problem with the crossing,” he said.
+
+“What problem?”
+
+He had no answer he could defend.
+
+The driver began to shut his door.
+
+From somewhere beneath the road came a deep, hollow report.
+
+The asphalt dropped.
+
+Not all at once. A narrow crack ran across the lower lane; then the retaining wall tilted outward, spilling earth into a drainage cut. The shuttle's front wheels rolled half a turn toward it.
+
+Elias grabbed the open door.
+
+“Brake!”
+
+The driver stamped down.
+
+The woman from the maintenance truck ran to the rear of the shuttle, pulling chocks from her storage compartment. Mara waved the passengers toward the uphill shoulder.
+
+A man stumbled on the step.
+
+Elias caught him by the coat.
+
+Behind them, the lower road folded into darkness.
+
+For several seconds the only sounds were the shuttle engine and someone crying very quietly.
+
+The driver stood beside Elias, staring at the gap.
+
+“How did you know?”
+
+Elias looked at Mara.
+
+“We didn't.”
+
+Above the crossing, on a power pole without wires, the red points appeared again.
+
+This time there were no headlights facing them.
+
+---
+
+The woman from the maintenance truck introduced herself as Ruth Bell.
+
+She kept counting the passengers even after they had all answered.
+
+“Seven with the driver,” she said. “Seven.”
+
+Her hands were trembling. She put them in her pockets.
+
+Mara photographed the collapsed road and the position of the shuttle. The pole was empty when she raised the camera.
+
+Ruth noticed where she was looking.
+
+“You saw it too.”
+
+“What did you see?” Elias asked.
+
+“Something on the roof yesterday. Bigger than a man. I told dispatch somebody had hung a tarp over the exhaust fans.”
+
+“Did you get a picture?”
+
+“I got told to finish my route.”
+
+One of the passengers spoke from the guardrail.
+
+“Mothman.”
+
+Mara turned toward him.
+
+He shrugged, embarrassed.
+
+“That's what people call things like that.”
+
+“A name doesn't tell us what it is,” she said.
+
+“No,” Ruth answered. “But it gives us something to say when we're frightened.”
+
+She offered Elias a clean rag for the blood on his hand.
+
+He hadn't noticed that the edge of the shuttle door had cut him.
+
+“We need to report the collapse,” Mara said.
+
+“I will,” Ruth replied. “Take my truck. Your car's blocking the only route the emergency crew can use.”
+
+Elias looked at the strangers gathered on the shoulder. A moment earlier they had been people he might have passed without noticing. Now he knew the sleeping man's name was Luis, that the driver had a wife waiting for him, that Ruth carried spare gloves because people never dressed warmly enough for the desert before dawn.
+
+Ruth followed his gaze.
+
+“My mother would say Yehovah gathered us all.”
+
+“You believe that?”
+
+“I believe we're here.”
+
+She pressed the truck keys into Mara's hand.
+
+“And whatever brought us, we're responsible for what we do next.”
+
+Elias helped her move the last passenger away from the broken edge.
+
+Before leaving, he copied the warning from Mara's receipt onto a second sheet. He signed it and asked Ruth to write down what she'd seen in her own words.
+
+If someone had known the road would fail, there were other possibilities besides prophecy.
+
+Someone might have made it fail.
+
+---
+
 The first armed men arrived wearing the same badges as the engineers.
 
 Calder recognized one of them from the cafeteria. The man always sent half his lunch back because of his blood sugar. Now he carried a rifle with the awkward care of someone afraid of damaging furniture.
@@ -195,7 +401,7 @@ It was the hand he had helped build.
 
 ---
 
-At the aircraft plant's perimeter, Mara stopped beside a guardhouse with no windows.
+At the aircraft plant's perimeter, Mara stopped Ruth's maintenance truck beside a guardhouse with no windows.
 
 A camera turned toward her.
 
@@ -461,6 +667,32 @@ The voice came closer.
 
 In his hand, the retaining clip began to warm.
 
+Outside the loading doors, something scraped along the roof.
+
+Calder lifted his eyes.
+
+Two red lights watched them through the high factory windows.
+
+The prototype curled its damaged hand around Elias's wrist.
+
+“Don't follow the wings.”
+
+From the empty supervisor's desk, the disconnected telephone began ringing again.
+
+Mara looked from the windows to the stretcher.
+
+“The warning saved those people.”
+
+Elias remembered Ruth on the roadside, counting the living.
+
+“Yes.”
+
+He held the loading door while Calder pushed the stretcher through.
+
+“That doesn't mean we know who sent it.”
+
+Behind them, the voice on the telephone began counting down.
+
 **End of Chapter Six**
 
-*Author's note: Asterion Works, its personnel, programs, artificial bodies, and supernatural events are fictional. “Skunkworks” describes the fictional team's secret experimental development model; this story does not attribute these activities to Lockheed Martin or its Skunk Works division. The chapter does not establish artificial consciousness, mind transfer, or extradimensional contact as real scientific achievements.*
+*Author's note: Asterion Works, its personnel, programs, artificial bodies, and supernatural events are fictional. “Skunkworks” describes the fictional team's secret experimental development model; this story does not attribute these activities to Lockheed Martin or its Skunk Works division. The winged figure and prophetic warnings are original fictional developments inspired by Mothman folklore, not verified reports or an adaptation of an existing book or film. Ruth's statement about Yehovah expresses her personal faith within the story. The chapter does not establish artificial consciousness, prophecy, mind transfer, or extradimensional contact as real scientific achievements.*
