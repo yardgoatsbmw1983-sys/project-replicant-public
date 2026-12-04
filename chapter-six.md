@@ -423,13 +423,11 @@ The gate opened.
 
 Mara said nothing.
 
-His door lock clicked.
-
-He tried the handle.
+Two guards moved beside the truck, blocking both doors.
 
 “Mara.”
 
-She pressed the unlock button. Nothing happened.
+She raised her hands where the guards could see them.
 
 A steel barrier rose behind the vehicle.
 
